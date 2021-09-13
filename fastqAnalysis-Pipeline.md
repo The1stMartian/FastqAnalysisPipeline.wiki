@@ -41,9 +41,9 @@ Pipeline:
 
 
 4) Set up MochiView:
-- [The MochiView Website](http://www.johnsonlab.ucsf.edu/mochi/)
-- Summary: a) ensure you have an updated version of Java installed (Windows or Linux), and b) Launch MochiView
-- Launching the app [instructions](http://www.johnsonlab.ucsf.edu/mochiview-downloads)
+- Download from the Johnson Lab at UCSF [MochiView Website](http://www.johnsonlab.ucsf.edu/mochi/)
+- Ensure you have an updated version of Java installed (Windows or Linux)
+- Instructions for launching the app can be found [here](http://www.johnsonlab.ucsf.edu/mochiview-downloads)
              
 Set up your genome:
 - Import your .fasta file:
