@@ -10,11 +10,11 @@ Pre-requisites:
 
 Pipeline:
 1) Users should normalize all fastq file names. The script will be expecting paired-end reads with format:<br>
-      sampleName1_R1.fq<br>
-      sampleName1_R2.fq<br>
-      sampleName2_R1.fq<br>
-      sampleName2_R2.fq<br><br>
-      <i>Place all files in a folder named "fastq" in the same directory as the fastqAnalysis.py script.</i>
+           sampleName1_R1.fq<br>
+           sampleName1_R2.fq<br>
+           sampleName2_R1.fq<br>
+           sampleName2_R2.fq<br><br>
+           <i>Place all files in a folder named "fastq" in the same directory as the fastqAnalysis.py script.</i>
 
 2) If needed, create a genome for your model organism:
       - Use bowtie2-build <fasta_file_path> <chosen_genome_name>
