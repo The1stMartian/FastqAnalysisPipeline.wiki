@@ -17,11 +17,12 @@ Pipeline:
            <i>Place all files in a folder named "fastq" in the same directory as the fastqAnalysis.py script.</i>
 
 2) If needed, create a genome for your model organism:
-      - Use bowtie2-build <fasta_file_path> <chosen_genome_name>
-      - place the resulting files into the folder named genomefiles
-      - Create a .saf file for your genome by opening an existing .saf file and saving it as <chosen_genome_name>.saf
-      - Download a features file from NCBI genome (example using bacteria):
-             - https://www.ncbi.nlm.nih.gov/genome/browse#!/overview/
+      - In the command line (linux/linux subsystem) bowtie2-build <fasta_file_path> <chosen_genome_name>
+      - Place the resulting output files into the folder named "genomefiles"
+      - Create a .saf file (feature coordinates/straind) for your genome by opening an existing .saf file and saving it as <chosen_genome_name>.saf
+      - To input features: 
+             - Download a features file from NCBI genome (example using bacteria)
+               https://www.ncbi.nlm.nih.gov/genome/browse#!/overview/
              - Enter your species name and click enter
              - Click "prokaryotes", NOT the species name link
              - Find your species and under the Accession tab, click the link formatted like "GCA_ ..."
