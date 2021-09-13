@@ -45,20 +45,35 @@ Pipeline:
              
 Set up your genome:
 - Import your .fasta file:
+
 ![](https://github.com/The1stMartian/fastqAnalysis/blob/main/doc/mochi1.png)
+
 - Import gene coordinate files
+
 ![](https://github.com/The1stMartian/fastqAnalysis/blob/main/doc/mochi2.png)
+
 - Import your normalized .wig files
+
 ![](https://github.com/The1stMartian/fastqAnalysis/blob/main/doc/mochi3.png)
+
 - Plot the data (Click "New Plot")
+
 ![](https://github.com/The1stMartian/fastqAnalysis/blob/main/doc/mochi8.png)
+
 - Select feature annotations to be shown
+
 ![](https://github.com/The1stMartian/fastqAnalysis/blob/main/doc/mochi5.png)
+
 - Select the data set(s) you want to visualize and pick line or column displays (and color)
+
 ![](https://github.com/The1stMartian/fastqAnalysis/blob/main/doc/mochi6.png)
+
 - Plot the data
+
 https://github.com/The1stMartian/fastqAnalysis/blob/main/doc/mochi9.png
+
 - Results:
+
 ![](https://github.com/The1stMartian/fastqAnalysis/blob/main/doc/mochi7.png)
 
 
