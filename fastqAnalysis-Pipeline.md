@@ -91,6 +91,9 @@ https://github.com/The1stMartian/fastqAnalysis/blob/main/doc/mochi9.png
 
      <i>If your genome's systematic name doesn't appear like "chrom=<systematicName>", then replace whatever is there with the proper name. No spaces!</i>
 
-- Now try re-importing the .wig file at this point.
+- Now try re-importing the .wig file.
+
+### Notes on wiggle file normalization: 
+The normalization script essentially allows all wiggle files to be directly compared by normalizing to the total reads. Without normalization, slight differences in the number of reads per library would throw off the scale. For example, if the same library was sequenced on two occasions, the resulting fastq files would likely have a different number of reads, resulting in one library simply having higher values than the other in visualization software. To account for differences in depth, the normalization script divides the value (read depth) at every nucleotide position by the sum of all values, then multiplies the resulting number (which is typically very small) by 10^6 to produce a values over 1 which is simply a convenient number to work with. The multiplier can be adjusted as need be by modifying the normalization script.  
 
 
