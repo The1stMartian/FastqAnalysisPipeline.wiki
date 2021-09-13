@@ -3,7 +3,7 @@
 The fastqAnalysis script is a simple Seq data analysis pipeline written in Python3 for Linux. It will map fastq files to the user-specified genome using Bowtie2 and output both sorted .bam files and normalized wiggle files that can be visualized in MochiView. It will also create a read-counts file based upon the features listed in the accompanying .saf file. This is particularly useful for RNA-Seq analyses.
 
 Pre-requisites:
-- Python3
+- Python3 [Installation instructions](https://docs.anaconda.com/anaconda/install/linux/).
 - Bowtie2. [Installation instructions](https://www.metagenomics.wiki/tools/bowtie2/install).
 - SamTools [Installation instructions](https://bioinformaticsreview.com/20210404/installing-samtools-on-ubuntu/#:~:text=%20Installing%20SAMtools%20on%20Ubuntu%20%201%20Preparing,We%20are%20in%20the%20same%20directory...%20More%20).
 
