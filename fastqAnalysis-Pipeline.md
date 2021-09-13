@@ -15,7 +15,7 @@ Pipeline:
            sampleName2_R1.fq<br>
            sampleName2_R2.fq<br><br>
            <i>Place all files in a folder named "fastq" in the same directory as the fastqAnalysis.py script.</i>
-<p>
+
 2) If needed, create a genome for your model organism:
       - In the command line (linux/linux subsystem) bowtie2-build <fasta_file_path> <chosen_genome_name>
       - Place the resulting output files into the folder named "genomefiles"
@@ -30,11 +30,11 @@ Pipeline:
              - Click the link that ends with "_feature_table.txt.gz"<br>
              - After downloading, open the file in excel<br>
              - Copy/Paste the coordinates, systematic gene name, and strand information columns into the .saf file.<br>
-             - Make sure the new .saf file is in the genomefiles folder<br><br>
+             - Make sure the new .saf file is in the genomefiles folder<br>
       - Create .mochi formatted gene coordinates files for later use:
              - Copy an existing .mochi file as <chosen_genome_name>.mochi
              - Copy/Paste feature information from your features file into the .mochi file and save.
-</p>
+
 3) Execute the mapping program:
       <i>python fastqAnalysis_v8.py</i>
 
