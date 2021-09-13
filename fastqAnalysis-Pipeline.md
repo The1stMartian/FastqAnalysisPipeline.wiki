@@ -73,7 +73,7 @@ Set up your genome:
 
 - Plot the data
 
-https://github.com/The1stMartian/fastqAnalysis/blob/main/doc/mochi9.png
+![](https://github.com/The1stMartian/fastqAnalysis/blob/main/doc/mochi9.png)
 
 - Results:
 
