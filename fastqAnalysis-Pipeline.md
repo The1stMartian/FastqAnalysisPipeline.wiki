@@ -4,8 +4,8 @@ The fastqAnalysis script is a simple Seq data analysis pipeline written in Pytho
 
 Pre-requisites:
 - Python3
-- Bowtie2. Installation instructions can be found [here](https://www.metagenomics.wiki/tools/bowtie2/install).
-- SamTools Installation instructions can be found [here](https://bioinformaticsreview.com/20210404/installing-samtools-on-ubuntu/#:~:text=%20Installing%20SAMtools%20on%20Ubuntu%20%201%20Preparing,We%20are%20in%20the%20same%20directory...%20More%20).
+- Bowtie2. [Installation instructions](https://www.metagenomics.wiki/tools/bowtie2/install).
+- SamTools [Installation instructions](https://bioinformaticsreview.com/20210404/installing-samtools-on-ubuntu/#:~:text=%20Installing%20SAMtools%20on%20Ubuntu%20%201%20Preparing,We%20are%20in%20the%20same%20directory...%20More%20).
 
 
 Pipeline:
