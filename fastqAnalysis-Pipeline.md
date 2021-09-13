@@ -9,7 +9,7 @@ Pre-requisites:
 
 
 Pipeline:
-1) Users should normalize all fastq file names. The script will be expecting paired-end reads with format:<br>
+1) Users should normalize all fastq file names. The script will be expecting paired-end reads with format:<br><br>
            sampleName1_R1.fq<br>
            sampleName1_R2.fq<br>
            sampleName2_R1.fq<br>
