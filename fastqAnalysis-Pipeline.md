@@ -4,8 +4,8 @@ The fastqAnalysis script is a simple Seq data analysis pipeline written in Pytho
 
 Pre-requisites:
 - Python3
-- Bowtie2 [Installation instructions.](https://www.metagenomics.wiki/tools/bowtie2/install).
-- SamTools [Instructions](https://bioinformaticsreview.com/20210404/installing-samtools-on-ubuntu/#:~:text=%20Installing%20SAMtools%20on%20Ubuntu%20%201%20Preparing,We%20are%20in%20the%20same%20directory...%20More%20)
+- Bowtie2. Installation instructions can be found [here](https://www.metagenomics.wiki/tools/bowtie2/install).
+- SamTools Installation instructions can be found [here](https://bioinformaticsreview.com/20210404/installing-samtools-on-ubuntu/#:~:text=%20Installing%20SAMtools%20on%20Ubuntu%20%201%20Preparing,We%20are%20in%20the%20same%20directory...%20More%20).
 
 
 Pipeline:
@@ -15,6 +15,7 @@ Pipeline:
       <sampleName2>_R1.fq
       <sampleName2>_R2.fq
       <i>Place all files in a folder named "fastq" in the same directory as the fastqAnalysis.py script.</i>
+
 2) If needed, create a genome for your model organism:
       - Use bowtie2-build <fasta_file_path> <chosen_genome_name>
       - place the resulting files into the folder named genomefiles
@@ -32,6 +33,7 @@ Pipeline:
       - Create .mochi formatted gene coordinates files for later use:
              - Copy an existing .mochi file as <chosen_genome_name>.mochi
              - Copy/Paste feature information from your features file into the .mochi file and save.
+
 3) Execute the mapping program:
       <i>python fastqAnalysis_v8.py</i>
 
@@ -77,7 +79,7 @@ https://github.com/The1stMartian/fastqAnalysis/blob/main/doc/mochi9.png
 ![](https://github.com/The1stMartian/fastqAnalysis/blob/main/doc/mochi7.png)
 
 
-Troubleshooting:
+### Troubleshooting:
 - One common error is that the .fasta file genome name doesn't match up the .wig file headers
 - To see if this is causing a problem, look at the fasta file header using either "head -n 1 <fastaFilePath>" or simply by opening the file in notepad. The file is large so notepad can be slow.
 - Write down the name in the first line, i.e. for JH642 the first line is >NZ_CP007800, so the systematic name is "NZ_CP007800".
