@@ -31,9 +31,9 @@ Pipeline:
              - After downloading, open the file in excel<br>
              - Copy/Paste the coordinates, systematic gene name, and strand information columns into the .saf file.<br>
              - Make sure the new .saf file is in the genomefiles folder<br>
-      - Create .mochi formatted gene coordinates files for later use:
-             - Copy an existing .mochi file as <chosen_genome_name>.mochi
-             - Copy/Paste feature information from your features file into the .mochi file and save.
+      - Create .mochi formatted gene coordinates files for later use:<br>
+             - Copy an existing .mochi file as <chosen_genome_name>.mochi<br>
+             - Copy/Paste feature information from your features file into the .mochi file and save.<br>
 
 3) Execute the mapping program:
       <i>python fastqAnalysis_v8.py</i>
